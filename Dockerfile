@@ -15,6 +15,7 @@ COPY . .
 # File copy (not ENV) so Docker does not expand the $ placeholders.
 COPY docker/vite-placeholders.env .env.production.local
 
+RUN pnpm theme
 RUN pnpm build
 
 FROM nginxinc/nginx-unprivileged:stable-alpine
