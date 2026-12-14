@@ -17,7 +17,7 @@ COPY docker/vite-placeholders.env .env.production.local
 
 RUN pnpm build
 
-FROM nginxinc/nginx-unprivileged:stable-alpine
+FROM nginx/nginx-unprivileged:stable-alpine@sha256:4d4a6da0f8f556d28219a23cf9560936a6c340575989adb5446e56847bf74829
 
 COPY --from=build /app/dist /usr/share/nginx/html
 
