@@ -83,6 +83,8 @@ You can use these names without an import:
 
 The three parameters are openEO `Parameter` objects, not plain Python values. Pass them to processes as arguments.
 
+Each property filter of the `Configuration` adds one more openEO parameter, named `filter_<property>` (for example `filter_eo_cloud_cover`). The collection is loaded with it already applied, so the code doesn't use it by name.
+
 ### openEO processes
 
 Write the openEO processes as `op.<name>`. All the processes of the [openEO processes catalog](https://processes.openeo.org/) are available:
